@@ -1,0 +1,35 @@
+# Core ML and Data Science Libraries
+pandas>=1.5.0
+numpy>=1.21.0
+scikit-learn>=1.1.0
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Web Framework for API
+Flask>=2.3.0
+Flask-CORS>=4.0.0
+
+# Data Collection and Web Scraping
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+
+# Additional ML Libraries
+xgboost>=1.6.0
+lightgbm>=3.3.0
+
+# Data Visualization and Analysis
+plotly>=5.10.0
+jupyter>=1.0.0
+notebook>=6.4.0
+
+# Utilities
+python-dateutil>=2.8.0
+pytz>=2022.1
+argparse>=1.4.0
+
+# Optional: For enhanced weather API support
+geopy>=2.2.0
+
+# Development and Testing
+pytest>=7.1.0
+pytest-cov>=3.0.0
