@@ -10,6 +10,9 @@ A production-ready Air Quality Index (AQI) prediction system using meteorologica
 
 Try the live demo interface to see the AQI prediction system in action! The demo provides a user-friendly web interface where you can input weather conditions and get instant AQI predictions.
 
+![simplescreenrecorder-2025-11-07_16 57 57-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/e6db7a88-b513-4aeb-bd1a-1e06c8e006ab)
+
+
 📍 **[View Demo Interface](./demo/)** - React/Flask frontend for interactive AQI prediction
 
 > **Note**: The demo folder contains a web interface that can be integrated with this Python backend to create a full-stack application. See [demo/README.md](./demo/README.md) for integration instructions.
